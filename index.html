@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Reading & Cinema Corner</title>
+
+    <style>
+        /* General styling */
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #101010;
+            color: #eeeeee;
+            line-height: 1.7;
+        }
+
+        /* Background image and header */
+        header {
+            background-image:
+                linear-gradient(rgba(0,0,0,0.75),
+                rgba(0,0,0,0.85)),
+                url('images/cinema background.jpg');
+
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        header h1 {
+            color: #d6b56d;
+            font-size: 42px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 20px;
+            letter-spacing: 3px;
+            color: #ffffff;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #1c1c1c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #d6b56d;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        /* Main content */
+        main {
+            width: 85%;
+            margin: auto;
+        }
+
+        section {
+            padding: 35px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        h2 {
+            color: #d6b56d;
+            font-size: 28px;
+        }
+
+        h3 {
+            color: #e5c987;
+        }
+
+        /* Cards and images */
+        .collection {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #202020;
+            padding: 15px;
+            border-radius: 10px;
+            width: 220px;
+            flex: 1 1 220px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        /* Links */
+        a {
+            color: #d6b56d;
+        }
+
+        /* Video */
+        iframe {
+            width: 100%;
+            max-width: 650px;
+            height: 350px;
+            border: 2px solid #d6b56d;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1c1c1c;
+            text-align: center;
+            padding: 25px;
+            color: #d6b56d;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            main {
+                width: 90%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website introduction -->
+    <header>
+        <h1>The Reading & Cinema Corner</h1>
+        <p>MY FAV MOVIES AND BOOKS</p>
+        <p><i>Where stories come alive.</i></p>
+    </header>
+
+    <!-- Navigation links -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#books">Books</a>
+        <a href="#movies">Movies</a>
+        <a href="#series">TV Series</a>
+        <a href="#video">Video</a>
+    </nav>
+
+    <main>
+
+        <!-- Introduction -->
+        <section id="about">
+            <h2>Welcome to My Collection</h2>
+
+            <p>
+                Welcome to <b>The Reading & Cinema Corner</b>,
+                a little space dedicated to my love for books
+                and movies. I enjoy exploring different stories,
+                discovering interesting characters and learning
+                something new through every experience.
+            </p>
+
+            <p>
+                From mystery and detective stories to comedy,
+                adventure and personal development, I love stories
+                that entertain, challenge and inspire me.
+                This website features some of my
+                <strong>all-time favourite books and movies.</strong>
+            </p>
+        </section>
+
+        <!-- Books section -->
+        <section id="books">
+            <h2>My Favourite Books</h2>
+
+            <p>
+                Reading allows me to explore different worlds,
+                understand people and gain new perspectives.
+                These are some of my favourite authors and books.
+            
+                  <!-- HTML list -->
+               <h3>My Reading List</h3>
+            <ul>
+                <li>Atomic Habits - James Clear</li>
+                <li>It Ends with Us - Colleen Hoover</li>
+                <li>Verity - Colleen Hoover</li>
+                <li>Ugly Love - Colleen Hoover</li>
+                <li>The Famous Five - Enid Blyton</li>
+                <li>The Secret Seven - Enid Blyton</li>
+                <li>Malory Towers - Enid Blyton</li>
+            </ul>
+
+            </p>
+
+            <div class="collection">
+
+                <div class="card">
+                    <img src="images/atomic habits.jpg"
+                         alt="Atomic Habits book cover">
+
+                    <h3>Atomic Habits</h3>
+                    <p><b>Author:</b> James Clear</p>
+
+                    <p>
+                        This book explores how small daily habits
+                        can lead to remarkable long-term changes.
+                        I enjoy its practical lessons about
+                        discipline, consistency and personal growth.
+                    </p>
+
+                    <p><i>My review: A great book for anyone
+                    interested in improving themselves.</i></p>
+
+                    <a href="https://jamesclear.com/atomic-habits"
+                       target="_blank">Learn more</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/collen hoover.jpg"
+                         alt="It Ends With Us book cover">
+
+                    <h3>Colleen Hoover Novels</h3>
+                    <p><b>Author:</b> Colleen Hoover</p>
+
+                    <p>
+                        Colleen Hoover writes emotional contemporary
+                        fiction and romance. Some of her popular
+                        books include It Ends with Us, Verity,
+                        November 9 and Ugly Love.
+                    </p>
+
+                    <p><i>My review: I enjoy the emotional depth,
+                    relationships and unexpected turns in her stories.</i></p>
+
+                    <a href="https://www.colleenhoover.com/"
+                       target="_blank">Visit author's website</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/famous five.jpg"
+                         alt="Famous Five book cover">
+
+                    <h3>Enid Blyton Novels</h3>
+                    <p><b>Author:</b> Enid Blyton</p>
+
+                    <p>
+                        Enid Blyton is known for her adventure,
+                        mystery and children's stories. Her famous
+                        collections include The Famous Five,
+                        The Secret Seven and Malory Towers.
+                    </p>
+
+                    <p><i>My review: I love the adventures,
+                    mysteries and imaginative worlds in her books.</i></p>
+
+                    <a href="https://www.enidblyton.co.uk/"
+                       target="_blank">Learn more</a>
+                </div>
+
+            </div>
+
+            <h3>My Favourite Book</h3>
+
+            <p>
+                <b>Atomic Habits by James Clear</b> stands out
+                because it explains how little actions can
+                gradually transform our lives. Its lessons
+                about building good habits and breaking bad
+                ones make it an interesting and practical read.
+                It reminds me that progress does not always
+                require huge changes; sometimes it begins
+                with one small step.
+            </p>
+
+        </section>
+
+        <!-- Movies section -->
+        <section id="movies">
+            <h2>My Favourite Movies</h2>
+
+            <p>
+                Movies are another way I enjoy storytelling.
+                I especially appreciate mystery, detective
+                investigations, comedy and classic films.
+
+                  <!-- Movie list -->
+            <h3>My Movie List</h3>
+
+            <ol>
+                <li>Knives Out</li>
+                <li>See How They Run</li>
+                <li>Murder on the Orient Express</li>
+                <li>Zootopia</li>
+                <li>Shrek</li>
+                <li>Home Alone</li>
+                <li>The Good, the Bad and the Ugly</li>
+                <li>Sherlock Holmes</li>
+            </ol>
+
+            </p>
+
+            <div class="collection">
+
+                <div class="card">
+                    <img src="images/Knives Out.jpg"
+                         alt="Knives Out movie image">
+
+                    <h3>Knives Out</h3>
+                    <p><b>Genre:</b> Murder Mystery</p>
+
+                    <p>
+                        A detective investigates the mysterious
+                        death of a wealthy novelist. As he
+                        questions the family, secrets and
+                        unexpected twists begin to emerge.
+                    </p>
+
+                    <p><i>My review: A fascinating mystery
+                    filled with suspense and clever twists.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt8946378/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/See How They Run.jpg"
+                         alt="See How They Run movie image">
+
+                    <h3>See How They Run</h3>
+                    <p><b>Genre:</b> Comedy / Mystery</p>
+
+                    <p>
+                        Set in the world of theatre, a murder
+                        investigation begins after a filmmaker
+                        is killed. Two detectives work together
+                        to uncover the truth.
+                    </p>
+
+                    <p><i>My review: A fun combination of
+                    detective work, humour and suspense.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt13640696/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/Murder On The Oriented Express.jpg"
+                         alt="Murder on the Orient Express movie image">
+
+                    <h3>Murder on the Orient Express</h3>
+                    <p><b>Genre:</b> Detective Mystery</p>
+
+                    <p>
+                        Detective Hercule Poirot investigates
+                        a murder aboard a luxurious train.
+                        Every passenger becomes a possible
+                        suspect in the investigation.
+                    </p>
+
+                    <p><i>My review: An interesting detective
+                    story with plenty of clues and suspense.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt3402236/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/Zootopia.jpg"
+                         alt="Zootopia movie image">
+
+                    <h3>Zootopia</h3>
+                    <p><b>Genre:</b> Animation / Comedy</p>
+
+                    <p>
+                        Judy Hopps, a determined rabbit police
+                        officer, teams up with a clever fox
+                        to solve a mysterious case in the
+                        animal city of Zootopia.
+                    </p>
+
+                    <p><i>My review: An entertaining movie
+                    with humour, adventure and meaningful lessons.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt2948356/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/Shrek.jpg"
+                         alt="Shrek movie image">
+
+                    <h3>Shrek</h3>
+                    <p><b>Genre:</b> Animation / Comedy</p>
+
+                    <p>
+                        Shrek, an ogre who enjoys his peaceful
+                        swamp, goes on an unexpected adventure
+                        after his home is filled with fairytale
+                        creatures.
+                    </p>
+
+                    <p><i>My review: A hilarious and memorable
+                    animated adventure.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt0126029/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/Home Alone.jpg"
+                         alt="Home Alone movie image">
+
+                    <h3>Home Alone</h3>
+                    <p><b>Genre:</b> Comedy</p>
+
+                    <p>
+                        Kevin McCallister is accidentally left
+                        home alone during Christmas. He must
+                        protect his house from two burglars
+                        using creative and funny tricks.
+                    </p>
+
+                    <p><i>My review: A classic comedy that
+                    never gets boring.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt0099785/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/The Good ,The Bad ,The Ugly.jpg"
+                         alt="The Good the Bad and the Ugly movie image">
+
+                    <h3>The Good, the Bad and the Ugly</h3>
+                    <p><b>Genre:</b> Western / Classic</p>
+
+                    <p>
+                        Three men compete to find a hidden
+                        treasure during the American Civil War.
+                        Their journey is filled with danger,
+                        rivalry and unexpected alliances.
+                    </p>
+
+                    <p><i>My review: A memorable classic with
+                    an interesting story and iconic atmosphere.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt0060196/"
+                       target="_blank">Movie information</a>
+                </div>
+
+                <div class="card">
+                    <img src="images/Sherlock Holmes.jpg"
+                         alt="Sherlock Holmes movie image">
+
+                    <h3>Sherlock Holmes</h3>
+                    <p><b>Genre:</b> Detective / Mystery</p>
+
+                    <p>
+                        The famous detective Sherlock Holmes
+                        uses observation, intelligence and
+                        deduction to solve complicated cases
+                        alongside Dr Watson.
+                    </p>
+
+                    <p><i>My review: I enjoy the investigations,
+                    clever deductions and mystery.</i></p>
+
+                    <a href="https://www.imdb.com/title/tt0988045/"
+                       target="_blank">Movie information</a>
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <!-- TV series section -->
+        <section id="series">
+
+            <h2>My Favourite TV Series</h2>
+
+            <h3>The Good Doctor</h3>
+
+            <p>
+                The Good Doctor is a medical drama series
+                about Dr Shaun Murphy, a young surgeon with
+                exceptional medical abilities who works at
+                a prestigious hospital.
+            </p>
+
+            <p>
+                I enjoy the medical cases, problem-solving
+                and the different challenges faced by
+                the characters.
+            </p>
+
+            <a href="https://www.imdb.com/title/tt6470478/"
+               target="_blank">Learn more about the series</a>
+
+        </section>
+
+        <!-- IFRAME section -->
+        <section id="video">
+
+            <h2>Movie Corner</h2>
+
+            <!-- Replace VIDEO_ID with a real YouTube video ID -->
+           
+            <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dzdpqRGA1qc?si=Gs-TqQEkhR2mIhQS&amp;start=36" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+        
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p><b>The Reading & Cinema Corner</b></p>
+        <p>Celebrating stories, imagination and creativity.</p>
+        <p>&copy; 2026 My Favourite Books and Movies</p>
+    </footer>
+
+</body>
+</html>
+
